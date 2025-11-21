@@ -15,102 +15,111 @@ const Timeline: React.FC = () => {
   const timelineItems: TimelineItem[] = [
     {
       id: 1,
-      date: "Tháng 1/2024",
-      title: "Lần đầu gặp nhau",
-      description: "Ngày định mệnh khi hai trái tim tìm thấy nhau trong quán café nhỏ ấy. Một cái nhìn, một nụ cười, và mọi thứ bắt đầu từ đây.",
+      date: "Tháng 11/2024",
+      title: "Lần đầu đi xem phim cùng nhau",
+      description: "Những buổi đi CGV xem phim cùng nhau, ngại vãi cức heheh.",
       icon: <Coffee className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      image: "/album/tháng 11 năm 2024.jpg"
     },
     {
       id: 2,
-      date: "Tháng 2/2024",
-      title: "Ngày chính thức yêu nhau",
-      description: "Valentine đáng nhớ nhất! Anh đã chính thức hỏi: 'Em có muốn làm người yêu anh không?' và em đã gật đầu với gương mặt đỏ bừng.",
-      icon: <Heart className="w-6 h-6" />,
-      image: "/api/placeholder/300/200",
+      date: "Tháng 12/2024",
+      title: "Giáng sinh rồi  nè",
+      description: "Giáng sinh đầu tiên cùng nhau! Chụp ảnh cùng  nhau, lúc đấy mặt đnag mụn ngại chụp ảnh vãi.",
+      icon: <Star className="w-6 h-6" />,
+      image: "/album/tháng 12 năm 2024.jpg",
       isSpecial: true
     },
     {
       id: 3,
-      date: "Tháng 3/2024",
-      title: "Hẹn hò đầu tiên",
-      description: "Chuyến xem phim đầu tiên cùng nhau. Em đã chọn một bộ phim lãng mạn và anh thì cứ ngắm em suốt buổi chiếu.",
+      date: "Tháng 1/2025",
+      title: "Nhiều lần đầu khác",
+      description: "Lần đầu ngắm pháo hoa cùng nhau,.. chụp ảnh h đỡ ngại hơn rồi đấy",
       icon: <Camera className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      image: "/album/tháng 1 năm 2025.jpg"
     },
     {
       id: 4,
-      date: "Tháng 4/2024",
-      title: "Picnic mùa xuân",
-      description: "Buổi picnic đầu tiên ở công viên khi hoa anh đào nở rộ. Chúng ta đã chụp vô số ảnh và cùng nhau làm bánh sandwich.",
-      icon: <Sparkles className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      date: "Tháng 2/2025",
+      title: "Đi chơi nhưng anh giận trong lòng",
+      description: "lần thứ 2 đi chùa, và anh giận nhưng em k biết anh giận gì huhuu.",
+      icon: <Heart className="w-6 h-6" />,
+      image: "/album/tháng 2.jpg",
+      isSpecial: true
     },
     {
       id: 5,
-      date: "Tháng 5/2024",
-      title: "Kỷ niệm 100 ngày yêu",
-      description: "100 ngày ngọt ngào đầu tiên! Anh đã tặng em 100 bông hoa giấy nhỏ, mỗi bông đều có một lời nhắn yêu thương.",
-      icon: <Star className="w-6 h-6" />,
-      image: "/api/placeholder/300/200",
-      isSpecial: true
+      date: "Tháng 3/2025",
+      title: "Làm bánh",
+      description: "lần đầu làm bánh cùng nhau nè, bánh ngon vãiiiiii.",
+      icon: <Camera className="w-6 h-6" />,
+      image: "/album/tháng 3.jpg"
     },
     {
       id: 6,
-      date: "Tháng 6/2024",
-      title: "Concert đầu tiên",
-      description: "Đi xem concert của ca sĩ em yêu thích. Dù anh không biết các bài hát nhưng thấy em vui là anh cũng hạnh phúc rồi.",
-      icon: <Music className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      date: "Tháng 4/2025",
+      title: "Cùng nhau vượt qua thử thách",
+      description: "anh bắt đầu đi A80, sóng gió bắt đầu rồi nè.",
+      icon: <Sparkles className="w-6 h-6" />,
+      image: "/album/tháng 4.jpg"
     },
     {
       id: 7,
-      date: "Tháng 7/2024",
-      title: "Chuyến du lịch đầu tiên",
-      description: "Đà Lạt - thành phố ngàn hoa. Chúng ta đã cùng nhau ngắm hoàng hôn trên đồi chè và hứa sẽ đi thật nhiều nơi bên nhau.",
-      icon: <Plane className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
-    },
-    {
-      id: 8,
-      date: "Tháng 8/2024",
-      title: "Sinh nhật của em",
-      description: "Sinh nhật 20 tuổi của em. Anh đã chuẩn bị một bữa tiệc nhỏ với bánh kem tự làm (hơi lệch nhưng em vẫn khen ngon!).",
-      icon: <Cake className="w-6 h-6" />,
-      image: "/api/placeholder/300/200",
+      date: "Tháng 5/2025",
+      title: "Lần đầu thăm anh",
+      description: "lần đầu tiên thấy anh mặc đồ như thế này, đẹp trai vãi, mà hơi đen, nhưng iuuu.",
+      icon: <Star className="w-6 h-6" />,
+      image: "/album/tháng 5.jpg",
       isSpecial: true
     },
     {
+      id: 8,
+      date: "Tháng 6/2025",
+      title: "Sinh nhật",
+      description: "Sinh nhật sớm 1 ngày tại hòa lạc dia dia.",
+      icon: <Heart className="w-6 h-6" />,
+      image: "/album/tháng 6.jpg"
+    },
+    {
       id: 9,
-      date: "Tháng 9/2024",
-      title: "Học nấu ăn cùng nhau",
-      description: "Bắt đầu học nấu những món ăn em thích. Từ việc đổ muối thành đường cho đến những bữa cơm ngon lành.",
-      icon: <BookOpen className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      date: "Tháng 7/2025",
+      title: "Tiếp tục đi thăm anh ",
+      description: "Đen kinh khủng, hong mún chụp hình lun é. có mỗi tấm này heheh.",
+      icon: <Camera className="w-6 h-6" />,
+      image: "/album/tháng 7.jpg"
     },
     {
       id: 10,
-      date: "Tháng 10/2024",
-      title: "Gaming cùng nhau",
-      description: "Em bắt đầu chơi game cùng anh. Dù chưa giỏi nhưng thật vui khi có thể chia sẻ sở thích này với em.",
-      icon: <Gamepad2 className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      date: "Tháng 8/2025",
+      title: "Vẫn thăm",
+      description: "em đẹp gái còn anh xấu.",
+      icon: <BookOpen className="w-6 h-6" />,
+      image: "/album/tháng 8.jpg"
     },
     {
       id: 11,
-      date: "Tháng 11/2024",
-      title: "Kỷ niệm 9 tháng",
-      description: "9 tháng bên nhau và tình yêu ngày càng sâu đậm hơn. Anh biết em chính là người anh muốn gắn bó cả đời.",
-      icon: <Gift className="w-6 h-6" />,
-      image: "/api/placeholder/300/200"
+      date: "Tháng 9/2025",
+      title: "Hoàn thành nhiệm vụ Tổ Quốc",
+      description: "đã quá đi, yêu yêu.",
+      icon: <Camera className="w-6 h-6" />,
+      image: "/album/tháng 9.jpg"
     },
     {
       id: 12,
-      date: "Tháng 12/2024",
-      title: "Giáng sinh đầu tiên",
-      description: "Giáng sinh đầu tiên bên nhau. Cùng trang trí cây thông, tặng quà và hứa hẹn sẽ có thật nhiều mùa Giáng sinh bên nhau.",
-      icon: <Star className="w-6 h-6" />,
-      image: "/api/placeholder/300/200",
+      date: "Tháng 10/2025",
+      title: "kỉ niệm 1 năm sớm",
+      description: "photobooth hong người đẹp.",
+      icon: <Heart className="w-6 h-6" />,
+      image: "/album/tháng 10.jpg",
+      isSpecial: true
+    },
+    {
+      id: 13,
+      date: "Tháng 11/2025",
+      title: "z là 1 năm bám nhau",
+      description: "Một năm đã trôi qua và tình yêu của chúng ta vẫn mỗi ngày một sâu đậm hơn. có nhiều lần đầu, và em mong chúng ta còn iu nhiều lần đầu nữa nhé anh yêu ơi.",
+      icon: <Gift className="w-6 h-6" />,
+      image: "/album/tháng 11 năm 2025.jpg",
       isSpecial: true
     }
   ];
@@ -123,7 +132,7 @@ const Timeline: React.FC = () => {
             Hành trình yêu thương
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Những khoảnh khắc đáng nhớ trong câu chuyện tình yêu của chúng ta
+            Những khoảnh khắc đáng nhớ trong câu chuyện tình yêu mà em kể về chúng ta
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-pink-400 to-pink-600 mx-auto rounded-full mt-4"></div>
         </div>

@@ -46,7 +46,7 @@ const LoveMessages: React.FC = () => {
             Lời nhắn gửi yêu thương
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Những lời tình yêu chân thành nhất từ trái tim đôi ta
+            Những lời tình yêu chân thành nhất từ trái tim em dành cho anh
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-pink-400 to-pink-600 mx-auto rounded-full mt-4"></div>
         </div>
@@ -125,7 +125,7 @@ const LoveMessages: React.FC = () => {
         {/* Love stats */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="text-center p-6 bg-white rounded-2xl shadow-pink">
-            <div className="text-3xl font-bold text-pink-600 mb-2">303</div>
+            <div className="text-3xl font-bold text-pink-600 mb-2">365</div>
             <div className="text-gray-600 text-sm">Ngày yêu nhau</div>
           </div>
           <div className="text-center p-6 bg-white rounded-2xl shadow-pink">

@@ -54,12 +54,12 @@ const MusicPage: React.FC = () => {
           <div className="flex items-center justify-center space-x-4 mb-6">
             <Headphones className="w-12 h-12 text-pink-500 animate-bounce" />
             <h2 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-pink-600 via-purple-600 to-rose-600 bg-clip-text text-transparent font-sedgwick" style={{ lineHeight: '2' }}>
-              Âm Nhạc Của Em
+              Âm Nhạc Của Chúng Ta
             </h2>
             <Headphones className="w-12 h-12 text-pink-500 animate-bounce" style={{ animationDelay: '0.5s' }} />
           </div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Những giai điệu ngọt ngào mà em yêu thích, cũng là những bài hát anh nghe để nhớ em mỗi ngày
+            Những giai điệu ngọt ngào mà em chọn dành cho anh, cũng là những bài hát kể về câu chuyện tình yêu của chúng ta
           </p>
           <div className="w-32 h-1 bg-gradient-to-r from-pink-400 via-purple-400 to-rose-400 mx-auto rounded-full mt-6"></div>
         </div>
@@ -138,7 +138,7 @@ const MusicPage: React.FC = () => {
                 <Heart className="w-8 h-8 text-pink-500" fill="currentColor" />
               </h4>
               <p className="text-gray-600">
-                Những lời ca ngọt ngào mà em thường ngân nga
+                Những lời ca ngọt ngào mà em hát cho anh nghe
               </p>
             </div>
 

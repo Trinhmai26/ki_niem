@@ -12,32 +12,26 @@ const PhotoAlbum: React.FC = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<number | null>(null);
 
   const photos: Photo[] = [
-    { id: 1, src: "/api/placeholder/400/300", alt: "Kỷ niệm 1", caption: "Lần đầu đi xem phim cùng nhau" },
-    { id: 2, src: "/api/placeholder/300/400", alt: "Kỷ niệm 2", caption: "Ngày Valentine đầu tiên" },
-    { id: 3, src: "/api/placeholder/400/500", alt: "Kỷ niệm 3", caption: "Chuyến du lịch Đà Lạt" },
-    { id: 4, src: "/api/placeholder/350/300", alt: "Kỷ niệm 4", caption: "Sinh nhật của em" },
-    { id: 5, src: "/api/placeholder/400/350", alt: "Kỷ niệm 5", caption: "Picnic ở công viên" },
-    { id: 6, src: "/api/placeholder/300/350", alt: "Kỷ niệm 6", caption: "Nấu ăn cùng nhau" },
-    { id: 7, src: "/api/placeholder/450/300", alt: "Kỷ niệm 7", caption: "Xem hoàng hôn" },
-    { id: 8, src: "/api/placeholder/300/450", alt: "Kỷ niệm 8", caption: "Café buổi sáng" },
-    { id: 9, src: "/api/placeholder/400/400", alt: "Kỷ niệm 9", caption: "Kỷ niệm 100 ngày" },
-    { id: 10, src: "/api/placeholder/350/450", alt: "Kỷ niệm 10", caption: "Tự chụp hình đôi" },
-    { id: 11, src: "/api/placeholder/500/350", alt: "Kỷ niệm 11", caption: "Đi biển cùng nhau" },
-    { id: 12, src: "/api/placeholder/300/500", alt: "Kỷ niệm 12", caption: "Ngày mưa lãng mạn" },
-    { id: 13, src: "/api/placeholder/400/320", alt: "Kỷ niệm 13", caption: "Concert đầu tiên" },
-    { id: 14, src: "/api/placeholder/320/400", alt: "Kỷ niệm 14", caption: "Học nấu ăn cùng nhau" },
-    { id: 15, src: "/api/placeholder/450/350", alt: "Kỷ niệm 15", caption: "Chụp ảnh cưới thử" },
-    { id: 16, src: "/api/placeholder/350/400", alt: "Kỷ niệm 16", caption: "Đi chợ cùng nhau" },
-    { id: 17, src: "/api/placeholder/400/450", alt: "Kỷ niệm 17", caption: "Ngày cầu hôn" },
-    { id: 18, src: "/api/placeholder/300/380", alt: "Kỷ niệm 18", caption: "Tặng nhẫn đôi" },
-    { id: 19, src: "/api/placeholder/380/300", alt: "Kỷ niệm 19", caption: "Đạp xe quanh hồ" },
-    { id: 20, src: "/api/placeholder/420/350", alt: "Kỷ niệm 20", caption: "Tiệc sinh nhật anh" },
-    { id: 21, src: "/api/placeholder/350/420", alt: "Kỷ niệm 21", caption: "Đi karaoke" },
-    { id: 22, src: "/api/placeholder/450/400", alt: "Kỷ niệm 22", caption: "Mua sắm quần áo đôi" },
-    { id: 23, src: "/api/placeholder/400/380", alt: "Kỷ niệm 23", caption: "Thăm gia đình em" },
-    { id: 24, src: "/api/placeholder/360/450", alt: "Kỷ niệm 24", caption: "Chơi game cùng nhau" },
-    { id: 25, src: "/api/placeholder/480/350", alt: "Kỷ niệm 25", caption: "Làm bánh Valentine" },
-    { id: 26, src: "/api/placeholder/350/480", alt: "Kỷ niệm 26", caption: "Giáng sinh đầu tiên" }
+    { id: 1, src: "/album/z7244816647159_1ab9af230fdc2514e50422daa249f954.jpg", alt: "Kỷ niệm 1" },
+    { id: 2, src: "/album/z7244816657021_ecbd332a7b0c2338628189a4ca910158.jpg", alt: "Kỷ niệm 2" },
+    { id: 3, src: "/album/z7244816662459_c0dd1e6dba6c93f85ca4e9ae11bd5c9d.jpg", alt: "Kỷ niệm 3" },
+    { id: 4, src: "/album/z7244816663863_8250cad788df7313ce33c14ac02a7fbb.jpg", alt: "Kỷ niệm 4" },
+    { id: 5, src: "/album/z7244816673963_a1690356e7019aefb45f61d8eb6e19e0.jpg", alt: "Kỷ niệm 5" },
+    { id: 6, src: "/album/z7244817036197_1a24ff149dbdcf999c14dd247ceedd45.jpg", alt: "Kỷ niệm 6" },
+    { id: 7, src: "/album/z7244817047176_5a35565b2b916cec78a2404b4b69595a.jpg", alt: "Kỷ niệm 7" },
+    { id: 8, src: "/album/z7244817047345_ce37a21873af536bd952bc48d055276e.jpg", alt: "Kỷ niệm 8" },
+    { id: 9, src: "/album/z7244817055249_8915d7e179831cb34e7d072d82299ac1.jpg", alt: "Kỷ niệm 9" },
+    { id: 10, src: "/album/z7244817061401_c37a07c1eebfc174f184c4cd73feb925.jpg", alt: "Kỷ niệm 10" },
+    { id: 11, src: "/album/z7244817062965_05a67ed16b6cf291874d501cadc2d6ef.jpg", alt: "Kỷ niệm 11" },
+    { id: 12, src: "/album/z7244817073628_f15a917cd78b5ea35bd641ba67f12a47.jpg", alt: "Kỷ niệm 12" },
+    { id: 13, src: "/album/z7244817075213_7fff14e33154279e9a1838451d3f0b3c.jpg", alt: "Kỷ niệm 13" },
+    { id: 14, src: "/album/z7244817088735_a8357ad20d8f29a8443bf46d6660d365.jpg", alt: "Kỷ niệm 14" },
+    { id: 15, src: "/album/z7244817090068_892f4a40a636f09744f2a50e3bb1c5da.jpg", alt: "Kỷ niệm 15" },
+    { id: 16, src: "/album/z7244817096567_ce7d3c16266ef63963b396965b291896.jpg", alt: "Kỷ niệm 16" },
+    { id: 17, src: "/album/z7244817106962_9c4550330e1915fc559c1ca893d0beff.jpg", alt: "Kỷ niệm 17" },
+    { id: 18, src: "/album/z7244817108859_4807e1740ed48792856ee7b3bef3c6f3.jpg", alt: "Kỷ niệm 18" },
+    { id: 19, src: "/album/z7244817123479_f6184ec2362181d8fa5582c294a62494.jpg", alt: "Kỷ niệm 19" },
+    { id: 20, src: "/album/z7244817124267_ea644ac9ca81706987f0b2a82bcff3be.jpg", alt: "Kỷ niệm 20" }
   ];
 
   const openLightbox = (photoId: number) => {
@@ -74,7 +68,7 @@ const PhotoAlbum: React.FC = () => {
             Album ký ức
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Những khoảnh khắc đẹp nhất được lưu giữ trong ống kính và trái tim
+            Những khoảnh khắc đẹp nhất của chúng ta được em lưu giữ trong ống kính và trái tim
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-pink-400 to-pink-600 mx-auto rounded-full mt-4"></div>
         </div>
@@ -101,13 +95,7 @@ const PhotoAlbum: React.FC = () => {
                     fill="currentColor" 
                   />
                 </div>
-                
-                {/* Caption overlay */}
-                {photo.caption && (
-                  <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
-                    <p className="text-white text-sm font-medium">{photo.caption}</p>
-                  </div>
-                )}
+
               </div>
             </div>
           ))}
@@ -147,14 +135,7 @@ const PhotoAlbum: React.FC = () => {
                 className="max-w-full max-h-full object-contain rounded-lg"
               />
 
-              {/* Caption */}
-              {selectedPhotoData.caption && (
-                <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
-                  <p className="text-white text-lg font-medium text-center">
-                    {selectedPhotoData.caption}
-                  </p>
-                </div>
-              )}
+
             </div>
           </div>
         )}

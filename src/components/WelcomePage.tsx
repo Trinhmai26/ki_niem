@@ -169,7 +169,7 @@ const WelcomePage: React.FC<WelcomePageProps> = ({ onContinue }) => {
           <div className="flex justify-center items-center space-x-3 mb-2">
             <span className="text-2xl animate-pulse" style={{ animationDelay: '0.2s' }}>🌸</span>
             <p className="text-white/80 text-lg font-light tracking-widest font-sedgwick">
-              Made with endless love
+              Made with endless love for you
             </p>
             <span className="text-2xl animate-pulse" style={{ animationDelay: '0.6s' }}>🌸</span>
           </div>

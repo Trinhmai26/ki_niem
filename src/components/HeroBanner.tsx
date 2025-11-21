@@ -42,14 +42,14 @@ const HeroBanner: React.FC = () => {
           </p>
 
           <p className="text-lg text-gray-500 max-w-xl mx-auto leading-relaxed">
-            Mỗi khoảnh khắc bên nhau đều là những trang đẹp nhất trong cuốn sách tình yêu của đôi ta
+            Mỗi khoảnh khắc bên anh đều là những trang đẹp nhất trong cuốn sách tình yêu mà em viết dành cho anh
           </p>
 
           <button
             onClick={scrollToStory}
             className="inline-flex items-center px-8 py-4 bg-pink-500 text-white rounded-full shadow-md hover:bg-pink-600 hover:shadow-pink-md transition-all duration-300 font-medium text-lg group"
           >
-            Khám phá câu chuyện của chúng mình
+            Khám phá câu chuyện em viết cho anh
             <Heart className="ml-2 w-5 h-5 group-hover:animate-heart-pulse" />
           </button>
         </div>

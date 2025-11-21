@@ -249,14 +249,14 @@ const HomePage: React.FC<{ onOpenLetter: () => void }> = ({ onOpenLetter }) => {
             
             <div className="max-w-3xl mx-auto space-y-6">
               <p className="text-2xl md:text-3xl text-gray-700 font-light leading-relaxed">
-                Kỷ niệm hành trình yêu thương của chúng ta
+                Kỷ niệm hành trình yêu thương mà em viết cho anh
               </p>
               
               <div className="bg-white/60 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-pink-100/50">
                 <p className="text-lg text-gray-600 leading-relaxed font-medium">
-                  Mỗi khoảnh khắc bên nhau đều là những trang đẹp nhất
+                  Mỗi khoảnh khắc bên anh đều là những trang đẹp nhất
                   <br />
-                  trong cuốn sách tình yêu của đôi ta
+                  trong cuốn sách tình yêu mà em viết dành riêng cho anh
                 </p>
               </div>
             </div>
@@ -369,7 +369,7 @@ const LoveLetter: React.FC<{ onClose: () => void }> = ({ onClose }) => {
             <div className="p-4 md:p-10 space-y-6 md:space-y-8">
               <div className="prose prose-pink max-w-none">
                 <div className="text-center mb-6 md:mb-8">
-                  <p className="text-2xl md:text-3xl font-sedgwick text-pink-600 mb-4">Em yêu ơi,</p>
+                  <p className="text-2xl md:text-3xl font-sedgwick text-pink-600 mb-4">Anh yêu ơi,</p>
                   <div className="flex justify-center space-x-1">
                     {['💕', '🌸', '💖', '🌹', '💕'].map((emoji, i) => (
                       <span key={i} className="text-2xl animate-bounce" style={{ animationDelay: `${i * 0.1}s` }}>
@@ -382,27 +382,27 @@ const LoveLetter: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                 <div className="space-y-4 md:space-y-6 text-gray-700 leading-relaxed text-base md:text-lg">
                   <div className="bg-white/50 rounded-2xl p-4 md:p-6 border-l-4 border-pink-400">
                     <p>
-                      Từ ngày anh gặp em, cuộc đời anh như được thắp sáng bởi ánh nắng mặt trời. 
-                      Em là điều tuyệt vời nhất đã đến với anh, là lý do để anh mỉm cười mỗi ngày.
+                      Từ ngày em gặp anh, cuộc đời em như được thắp sáng bởi ánh nắng mặt trời. 
+                      Anh là điều tuyệt vời nhất đã đến với em, là lý do để em mỉm cười mỗi ngày.
                     </p>
                   </div>
 
                   <p>
-                    Những khoảnh khắc bên em đều là những kỷ niệm đáng trân trọng nhất trong lòng anh. 
+                    Những khoảnh khắc bên anh đều là những kỷ niệm đáng trân trọng nhất trong lòng em. 
                     Từ lần đầu gặp gỡ tại quán café nhỏ, đến những buổi tối dạo phố cùng nhau, 
                     mỗi giây phút đều là món quà quý giá mà cuộc sống ban tặng cho đôi ta.
                   </p>
 
                   <div className="bg-pink-50/80 rounded-2xl p-4 md:p-6 border border-pink-200/50">
                     <p>
-                      Anh hứa sẽ luôn yêu thương, che chở và đồng hành cùng em trên con đường dài phía trước. 
-                      Dù có khó khăn gì, anh cũng sẽ nắm tay em vượt qua tất cả.
+                      Em hứa sẽ luôn yêu thương, che chở và đồng hành cùng anh trên con đường dài phía trước. 
+                      Dù có khó khăn gì, em cũng sẽ nắm tay anh vượt qua tất cả.
                     </p>
                   </div>
 
                   <p>
-                    Em là tình yêu đầu tiên và cũng là tình yêu cuối cùng của anh. 
-                    Cảm ơn em đã đến bên anh và làm cho cuộc sống này trở nên ý nghĩa.
+                    Anh là tình yêu đầu tiên và cũng là tình yêu cuối cùng của em. 
+                    Cảm ơn anh đã đến bên em và làm cho cuộc sống này trở nên ý nghĩa.
                   </p>
                 </div>
 
@@ -423,8 +423,8 @@ const LoveLetter: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
                 <div className="text-right">
                   <div className="inline-block bg-white/60 rounded-2xl p-4 md:p-6 border border-pink-200/50">
-                    <p className="text-gray-600 font-sedgwick text-lg md:text-xl mb-2">Yêu em nhiều lắm,</p>
-                    <p className="text-pink-600 font-sedgwick text-2xl md:text-3xl">Đạt ❤️</p>
+                    <p className="text-gray-600 font-sedgwick text-lg md:text-xl mb-2">Yêu anh nhiều lắm,</p>
+                    <p className="text-pink-600 font-sedgwick text-2xl md:text-3xl">Mai ❤️</p>
                   </div>
                 </div>
               </div>
